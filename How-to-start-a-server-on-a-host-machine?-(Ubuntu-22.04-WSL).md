@@ -16,7 +16,7 @@ Create a file with our environment variables:
 ```
 $ touch .env
 ```
-Now write down the variables with the same names, otherwise, you will have to edit the application.properties file:
+Now write down the variables with the same names, otherwise, you will have to edit the [application.properties](https://github.com/Danylo-Honcharenko/meters_data_server/blob/main/src/main/resources/application.properties) file:
 ```
 DB_NAME_METERS=*your db name*
 DB_USER_METERS=*your db user*
