@@ -1,1 +1,0 @@
-Here you will find instructions for starting the server on Windows and Linux.
