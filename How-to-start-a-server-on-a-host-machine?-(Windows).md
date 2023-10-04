@@ -25,13 +25,13 @@ location of your Java installation.
 ```
 Then let's set the environment variable
 ```
-$Env:JAVA_HOME = "C:\Program Files\Java\jdk-21"
+PS C:\Users\user\Documents\meters_data_server> $Env:JAVA_HOME = "C:\Program Files\Java\jdk-21"
 ```
 It’s clear that where my path to the JDK is, you should have your own.
 
 You can also check whether our environment variable is set.
 ```
-Get-ChildItem Env:JAVA_HOME
+PS C:\Users\user\Documents\meters_data_server> Get-ChildItem Env:JAVA_HOME
 ```
 Then you can try loading the dependencies again.
 
