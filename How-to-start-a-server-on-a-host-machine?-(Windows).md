@@ -1,4 +1,4 @@
-In development, I always use Windows and IntelliJ IDEA, so an example of starting a server will be for users using this operating system.
+The steps are very similar to those for Linux.
 
 The components that I used when running the server on the host machine:
 * Windows 10 Home N
@@ -45,7 +45,7 @@ If you receive a message about a successful build, that's good.
 [INFO] ------------------------------------------------------------------------
 ```
 
-For convenience, let's create a file **env.cmd** and write the data for connecting to the database.
+After a successful build, let's set the environment variables. For convenience, let's create a file **env.cmd** and write the data for connecting to the database.
 ```
 @echo=off
 setx DB_NAME_METERS *your db name*
@@ -54,3 +54,4 @@ setx DB_PASSWORD_METERS *your DB user password*
 setx DB_IP_PORT_METERS 0.0.0.0:3306
 ```
 Of course, you can open cmd and set the data for connecting to the database one by one. Once installed just start the server.
+Now you can start the server from the IDE.
